@@ -3797,7 +3797,7 @@ a.espacio-aula:hover .espacio-ver { color: var(--white); border-color: var(--whi
   flex-shrink: 0;
   gap: var(--space-sm);
   padding-right: var(--space-sm);
-  animation: cinta 105s linear infinite; /* 15 diplomas de 250px: misma velocidad que antes (~38 px/s) */
+  animation: cinta 140s linear infinite; /* 20 diplomas de 250px: misma velocidad que antes (~38 px/s) */
 }
 
 .diplomas-cinta:hover .dip-pista { animation-play-state: paused; }
