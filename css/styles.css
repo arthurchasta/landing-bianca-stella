@@ -3797,12 +3797,12 @@ a.espacio-aula:hover .espacio-ver { color: var(--white); border-color: var(--whi
   flex-shrink: 0;
   gap: var(--space-sm);
   padding-right: var(--space-sm);
-  animation: cinta 84s linear infinite; /* 14 diplomas: misma velocidad que con 10 a 60s */
+  animation: cinta 105s linear infinite; /* 15 diplomas de 250px: misma velocidad que antes (~38 px/s) */
 }
 
 .diplomas-cinta:hover .dip-pista { animation-play-state: paused; }
 
-.dip-pista .diploma { flex: 0 0 210px; margin: 0; }
+.dip-pista .diploma { flex: 0 0 250px; margin: 0; }
 
 @media (prefers-reduced-motion: reduce) {
   .dip-pista { animation: none; }
@@ -4078,7 +4078,7 @@ a.espacio-aula:hover .espacio-ver { color: var(--white); border-color: var(--whi
 .video-marco video { width: 100%; height: 100%; object-fit: cover; display: block; background: var(--verde); }
 
 /* En la cinta, el diploma se ve entero (no recortado) */
-.dip-pista .diploma-foto { display: flex; align-items: center; justify-content: center; padding: 6px; }
+.dip-pista .diploma-foto { display: flex; align-items: center; justify-content: center; padding: 6px; aspect-ratio: 4 / 3; } /* horizontal, igual que TuEA: los verticales se ven mas chicos adentro */
 .dip-pista .diploma-foto img { object-fit: contain; border-radius: 2px; }
 .dip-pista .diploma-foto:not([data-pendiente])::after { content: none; }
 
